@@ -1,4 +1,4 @@
-# IT23710610\_ITPM\_Assignment\_1
+# IT23710610\_ITPM\_Assignment\_a
 
 Sinhala Transliteration Accuracy Testing
 Playwright Automation 🇱🇰
